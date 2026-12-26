@@ -1,4 +1,4 @@
-# Results in Simple Words
+# Results 
 
 **The question:** can we trap a thin sheet of electrons where GaAs meets AlGaAs, and what controls how many we get?
 
