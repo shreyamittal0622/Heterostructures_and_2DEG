@@ -152,7 +152,15 @@ These band shapes are unfinished iterations, so their differences do not measure
 
 **Method:** analytical 2DEG formulas for an assumed density of 10¹² cm⁻² and mobility of 10⁵ cm²/(V·s).
 
-$$k_F=\sqrt{2\pi n_s},\quad E_F=\frac{\pi\hbar^2n_s}{m^*},\quad v_F=\frac{\hbar k_F}{m^*},\quad\tau=\frac{\mu m^*}{e},\quad\ell=v_F\tau$$
+$$k_F=\sqrt{2\pi n_s}$$
+
+$$E_F=\frac{\pi\hbar^2 n_s}{m^*}$$
+
+$$v_F=\frac{\hbar k_F}{m^*}$$
+
+$$\tau=\frac{\mu m^*}{e}$$
+
+$$\ell=v_F\,\tau$$
 
 | k_F | E_F | v_F | τ | ℓ |
 |---|---|---|---|---|
